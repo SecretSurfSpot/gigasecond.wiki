@@ -51,3 +51,5 @@ So regardless of whether the program is called with a LocalDate parameter, of Lo
 ```
 new Gigasecond(LocalDateTime.of(2015, Month.JANUARY, 24, 22, 0, 0));
 ```
+
+The second constructor method is always called.
