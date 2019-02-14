@@ -24,14 +24,14 @@ class Gigasecond {
     // first constructor method
     Gigasecond(LocalDate birthDate) {
       this(birthDate.atStartOfDay());
+      // dateTime = birthDate.atStartOfDay();
     }
 
     // second constructor method
     Gigasecond(LocalDateTime birthDateTime) {
       dateTime = birthDateTime;
     }
-
-    
+ 
     LocalDateTime getDateTime() {
       return dateTime.plusSeconds(GIGASECOND);
     }
@@ -41,6 +41,10 @@ When the program called with a LocalDate parameter, as below:
 ```
 new Gigasecond(LocalDate.of(1959, Month.JULY, 19));
 ```
-the first constructor method is called (as that accepts LocalDate type variable), the code:
+the first constructor method is called (as that accepts a LocalDate type variable), the code within the first constructor:
 ```
 this(birthDate.atStartOfDay());
+```
+then calls the second constructor method (as that accepts a LocalDateTime type variable).
+
+My question when 
