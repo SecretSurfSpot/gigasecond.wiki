@@ -24,7 +24,7 @@ class Gigasecond {
     // first constructor method
     Gigasecond(LocalDate birthDate) {
       this(birthDate.atStartOfDay());
-      // dateTime = birthDate.atStartOfDay();
+      // dateTime = birthDate.atStartOfDay(); // Code used prior to adding constructor chaining method above
     }
 
     // second constructor method
