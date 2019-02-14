@@ -23,8 +23,11 @@ This is the first time I'd heard about constructor chaining, which in the contex
     Gigasecond(LocalDateTime birthDateTime) {
       dateTime = birthDateTime;
     }
+
 ```
-
-
-
+When the program called with a LocalDate parameter, as below:
+```
+new Gigasecond(LocalDate.of(1959, Month.JULY, 19));
+```
+the first constructor method is called (as that accepts LocalDate type variable)
 
