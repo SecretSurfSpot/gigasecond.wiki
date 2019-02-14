@@ -37,7 +37,7 @@ class Gigasecond {
     }
 }
 ```
-When the program called with a LocalDate parameter, as below:
+When the program is called with a LocalDate parameter, as below:
 ```
 new Gigasecond(LocalDate.of(1959, Month.JULY, 19));
 ```
@@ -46,5 +46,3 @@ the first constructor method is called (as that accepts a LocalDate type variabl
 this(birthDate.atStartOfDay());
 ```
 then calls the second constructor method (as that accepts a LocalDateTime type variable).
-
-My question when 
