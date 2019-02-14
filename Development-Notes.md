@@ -29,11 +29,11 @@ class Gigasecond {
 
     // second constructor method
     Gigasecond(LocalDateTime birthDateTime) {
-      dateTime = birthDateTime;
+      dateTime = birthDateTime.plusSeconds(GIGASECOND);
     }
- 
+
     LocalDateTime getDateTime() {
-      return dateTime.plusSeconds(GIGASECOND);
+      return dateTime;
     }
 }
 ```
@@ -46,3 +46,8 @@ the first constructor method is called (as that accepts a LocalDate type variabl
 this(birthDate.atStartOfDay());
 ```
 then calls the second constructor method (as that accepts a LocalDateTime type variable).
+
+So regardless of whether the program is called with a LocalDate parameter, of LocalDateTime, as below:
+```
+new Gigasecond(LocalDateTime.of(2015, Month.JANUARY, 24, 22, 0, 0));
+```
