@@ -16,18 +16,31 @@ Of these the .plusSeconds method was key: **.plusSeconds(GIGASECOND)** where GIG
 This is the first time I'd heard about constructor chaining, which in the context of its use within the gigasecond is reasonably straight forward. The code below uses constructor chaining.
 
 ``` 
+class Gigasecond {
+
+    public LocalDateTime dateTime;
+    public static final int GIGASECOND = 1000000000;
+
+    // first constructor method
     Gigasecond(LocalDate birthDate) {
       this(birthDate.atStartOfDay());
     }
 
+    // second constructor method
     Gigasecond(LocalDateTime birthDateTime) {
       dateTime = birthDateTime;
     }
 
+    
+    LocalDateTime getDateTime() {
+      return dateTime.plusSeconds(GIGASECOND);
+    }
+}
 ```
 When the program called with a LocalDate parameter, as below:
 ```
 new Gigasecond(LocalDate.of(1959, Month.JULY, 19));
 ```
-the first constructor method is called (as that accepts LocalDate type variable)
-
+the first constructor method is called (as that accepts LocalDate type variable), the code:
+```
+this(birthDate.atStartOfDay());
