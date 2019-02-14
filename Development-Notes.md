@@ -16,7 +16,7 @@ Of these the .plusSeconds method was key: **.plusSeconds(GIGASECOND)** where GIG
 This is the first time I'd heard about constructor chaining, which in the context of its use within the gigasecond is reasonably straight forward. The code below uses constructor chaining.
 
 ``` 
- Gigasecond(LocalDate birthDate) {
+    Gigasecond(LocalDate birthDate) {
       this(birthDate.atStartOfDay());
     }
 
