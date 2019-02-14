@@ -1,5 +1,7 @@
 # Development Notes
 
+## .plusSeconds
+
 Initially I began thinking about how to calculate the date and time 1 gigasecond (billion seconds) from a given date (and time). But soon came across the following methods, that can be used with LocalDate and LocalDateTime values:
 
 - .plusDays(11574)
@@ -8,4 +10,21 @@ Initially I began thinking about how to calculate the date and time 1 gigasecond
 - .plusSeconds(40)
 
 Of these the .plusSeconds method was key: **.plusSeconds(GIGASECOND)** where GIGASECOND is a static final (Java's version of a constant).
+
+## Constructor Chaining
+
+This is the first time I'd heard about constructor chaining, which in the context of its use within the gigasecond is reasonably straight forward. The code below uses constructor chaining.
+
+``` 
+ Gigasecond(LocalDate birthDate) {
+      this(birthDate.atStartOfDay());
+    }
+
+    Gigasecond(LocalDateTime birthDateTime) {
+      dateTime = birthDateTime;
+    }
+```
+
+
+
 
